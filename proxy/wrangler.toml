@@ -1,0 +1,6 @@
+name = "unicorn-proxy"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+# No plain-text vars — secrets are set via: wrangler secret put GEMINI_API_KEY

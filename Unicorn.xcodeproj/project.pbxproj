@@ -1,0 +1,426 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02447F617CD1B2D6F488ED4A /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D2E558880F5304A667E3B73 /* Constants.swift */; };
+		09DD1318A9F85F3F63D71C4F /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEEA873F2A5E9B87ABEE23F4 /* NotificationManager.swift */; };
+		1145CE7F98F04AF7D170C94D /* Decision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6374DFFCB30E6E019891E642 /* Decision.swift */; };
+		189A76AF0C6BB916F312A063 /* UnicornCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7141ACDD3D6AC8B684CE1D57 /* UnicornCardView.swift */; };
+		1A9CAA8AC50C918DE1FAC37E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2478E28A3CC7FD3D95B457A /* ContentView.swift */; };
+		2B184A5811865255253E33CC /* GameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE0AFD86ECCC4173B55B8675 /* GameOverView.swift */; };
+		3B6CE5B95FDED9DC44DD2C71 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17EDAAF9ABD6F73F1AC00E58 /* GameEngine.swift */; };
+		53CE7B6725A10274618C6B1F /* UnicornApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DE5B8EA31A0E1216472ED48 /* UnicornApp.swift */; };
+		658A80DAA082612B16A516FE /* MetricPillarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1E7BD08ACFB54975698A09D /* MetricPillarView.swift */; };
+		6C36496278BABC069FB10849 /* lennys_excerpts.json in Resources */ = {isa = PBXBuildFile; fileRef = 98CAEC8D57467E4A688F4884 /* lennys_excerpts.json */; };
+		77DCEC9CFA8612EF95E4AC8A /* StartupProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 083580B84374EB3C4886AF44 /* StartupProfile.swift */; };
+		7F80E7119A00BC1667DC4FF3 /* DailyPivotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1AF744A4CB2F131A66FE06 /* DailyPivotView.swift */; };
+		89B0F87C19872138D0B05549 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8E71B9D63B8C1BA383A928E /* GameState.swift */; };
+		A3D452C469A91E93F1EB75FF /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 417235D7595181F45011836C /* GlassCard.swift */; };
+		B13CB323B4C3DC6C8311E249 /* DailyScenario.swift in Sources */ = {isa = PBXBuildFile; fileRef = F16407F1578E23EC841351B6 /* DailyScenario.swift */; };
+		B8D30A3E5937149863FF9F6F /* GeminiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C86EAA9FDBDA1DEA50D2E4A /* GeminiService.swift */; };
+		B9632DC86500C95A60C5F4FA /* LocalStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F86BE3860F9CF6CE05C7D3D0 /* LocalStorage.swift */; };
+		C4255B87237D80CFF4503D85 /* ChronicleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DA76C060F6A0D7BAE45967 /* ChronicleView.swift */; };
+		C49006545487BE3A15F80118 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9F03B746C814FC85B484C9B /* OnboardingView.swift */; };
+		C8EA040B55E949CF1297F129 /* TranscriptLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CFF4B17D73236C9B968A2EE /* TranscriptLoader.swift */; };
+		CB859246B9F2BDD694E768DD /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D09BD7FF8D7D27EDD8701A0F /* SplashView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		083580B84374EB3C4886AF44 /* StartupProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupProfile.swift; sourceTree = "<group>"; };
+		17EDAAF9ABD6F73F1AC00E58 /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		2CD8ADA4B74CA6F25EE0D4AE /* Unicorn.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Unicorn.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D2E558880F5304A667E3B73 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		3A1AF744A4CB2F131A66FE06 /* DailyPivotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyPivotView.swift; sourceTree = "<group>"; };
+		417235D7595181F45011836C /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		4C86EAA9FDBDA1DEA50D2E4A /* GeminiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeminiService.swift; sourceTree = "<group>"; };
+		6374DFFCB30E6E019891E642 /* Decision.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Decision.swift; sourceTree = "<group>"; };
+		6CFF4B17D73236C9B968A2EE /* TranscriptLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptLoader.swift; sourceTree = "<group>"; };
+		6DE5B8EA31A0E1216472ED48 /* UnicornApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnicornApp.swift; sourceTree = "<group>"; };
+		7141ACDD3D6AC8B684CE1D57 /* UnicornCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnicornCardView.swift; sourceTree = "<group>"; };
+		98CAEC8D57467E4A688F4884 /* lennys_excerpts.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = lennys_excerpts.json; sourceTree = "<group>"; };
+		A1E7BD08ACFB54975698A09D /* MetricPillarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricPillarView.swift; sourceTree = "<group>"; };
+		B9F03B746C814FC85B484C9B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		C0DA76C060F6A0D7BAE45967 /* ChronicleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronicleView.swift; sourceTree = "<group>"; };
+		CAB0DBEF734067F513B7E5E0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D09BD7FF8D7D27EDD8701A0F /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		DE0AFD86ECCC4173B55B8675 /* GameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameOverView.swift; sourceTree = "<group>"; };
+		E2478E28A3CC7FD3D95B457A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E8E71B9D63B8C1BA383A928E /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		F16407F1578E23EC841351B6 /* DailyScenario.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyScenario.swift; sourceTree = "<group>"; };
+		F86BE3860F9CF6CE05C7D3D0 /* LocalStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStorage.swift; sourceTree = "<group>"; };
+		FEEA873F2A5E9B87ABEE23F4 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		42340F93829BA8B3FD7E8312 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				417235D7595181F45011836C /* GlassCard.swift */,
+				A1E7BD08ACFB54975698A09D /* MetricPillarView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		4ECF2B28340B43D6A3FAD27D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2CD8ADA4B74CA6F25EE0D4AE /* Unicorn.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5D3A435697C5F4EE93F26E5F = {
+			isa = PBXGroup;
+			children = (
+				5DA811E0D722905609868288 /* Unicorn */,
+				4ECF2B28340B43D6A3FAD27D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5DA811E0D722905609868288 /* Unicorn */ = {
+			isa = PBXGroup;
+			children = (
+				2D2E558880F5304A667E3B73 /* Constants.swift */,
+				E2478E28A3CC7FD3D95B457A /* ContentView.swift */,
+				CAB0DBEF734067F513B7E5E0 /* Info.plist */,
+				6DE5B8EA31A0E1216472ED48 /* UnicornApp.swift */,
+				9F1F5BF72291A8828CA38BCA /* Models */,
+				7F7E6A9EAC7F5B2FBEDDD591 /* Resources */,
+				64A59F0ACF5EE0177D0C61CF /* Services */,
+				A31EBBA01F0750D80DD81607 /* Views */,
+			);
+			path = Unicorn;
+			sourceTree = "<group>";
+		};
+		64A59F0ACF5EE0177D0C61CF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				17EDAAF9ABD6F73F1AC00E58 /* GameEngine.swift */,
+				4C86EAA9FDBDA1DEA50D2E4A /* GeminiService.swift */,
+				F86BE3860F9CF6CE05C7D3D0 /* LocalStorage.swift */,
+				FEEA873F2A5E9B87ABEE23F4 /* NotificationManager.swift */,
+				6CFF4B17D73236C9B968A2EE /* TranscriptLoader.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7F7E6A9EAC7F5B2FBEDDD591 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				98CAEC8D57467E4A688F4884 /* lennys_excerpts.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9F1F5BF72291A8828CA38BCA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F16407F1578E23EC841351B6 /* DailyScenario.swift */,
+				6374DFFCB30E6E019891E642 /* Decision.swift */,
+				E8E71B9D63B8C1BA383A928E /* GameState.swift */,
+				083580B84374EB3C4886AF44 /* StartupProfile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A31EBBA01F0750D80DD81607 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				C0DA76C060F6A0D7BAE45967 /* ChronicleView.swift */,
+				3A1AF744A4CB2F131A66FE06 /* DailyPivotView.swift */,
+				DE0AFD86ECCC4173B55B8675 /* GameOverView.swift */,
+				B9F03B746C814FC85B484C9B /* OnboardingView.swift */,
+				D09BD7FF8D7D27EDD8701A0F /* SplashView.swift */,
+				7141ACDD3D6AC8B684CE1D57 /* UnicornCardView.swift */,
+				42340F93829BA8B3FD7E8312 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E6EC9FEC0D279647BE3ED10B /* Unicorn */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5E13191E79B2B4CEA424A8B5 /* Build configuration list for PBXNativeTarget "Unicorn" */;
+			buildPhases = (
+				D205B7761525DF2C1BE9EB2C /* Sources */,
+				E43ECA42346E8F4ACC6E0F8F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Unicorn;
+			packageProductDependencies = (
+			);
+			productName = Unicorn;
+			productReference = 2CD8ADA4B74CA6F25EE0D4AE /* Unicorn.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DCE32208270527A675E29F9E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E6EC9FEC0D279647BE3ED10B = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = FAF04864596DCF2F5E6BC77A /* Build configuration list for PBXProject "Unicorn" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5D3A435697C5F4EE93F26E5F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E6EC9FEC0D279647BE3ED10B /* Unicorn */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E43ECA42346E8F4ACC6E0F8F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C36496278BABC069FB10849 /* lennys_excerpts.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D205B7761525DF2C1BE9EB2C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4255B87237D80CFF4503D85 /* ChronicleView.swift in Sources */,
+				02447F617CD1B2D6F488ED4A /* Constants.swift in Sources */,
+				1A9CAA8AC50C918DE1FAC37E /* ContentView.swift in Sources */,
+				7F80E7119A00BC1667DC4FF3 /* DailyPivotView.swift in Sources */,
+				B13CB323B4C3DC6C8311E249 /* DailyScenario.swift in Sources */,
+				1145CE7F98F04AF7D170C94D /* Decision.swift in Sources */,
+				3B6CE5B95FDED9DC44DD2C71 /* GameEngine.swift in Sources */,
+				2B184A5811865255253E33CC /* GameOverView.swift in Sources */,
+				89B0F87C19872138D0B05549 /* GameState.swift in Sources */,
+				B8D30A3E5937149863FF9F6F /* GeminiService.swift in Sources */,
+				A3D452C469A91E93F1EB75FF /* GlassCard.swift in Sources */,
+				B9632DC86500C95A60C5F4FA /* LocalStorage.swift in Sources */,
+				658A80DAA082612B16A516FE /* MetricPillarView.swift in Sources */,
+				09DD1318A9F85F3F63D71C4F /* NotificationManager.swift in Sources */,
+				C49006545487BE3A15F80118 /* OnboardingView.swift in Sources */,
+				CB859246B9F2BDD694E768DD /* SplashView.swift in Sources */,
+				77DCEC9CFA8612EF95E4AC8A /* StartupProfile.swift in Sources */,
+				C8EA040B55E949CF1297F129 /* TranscriptLoader.swift in Sources */,
+				53CE7B6725A10274618C6B1F /* UnicornApp.swift in Sources */,
+				189A76AF0C6BB916F312A063 /* UnicornCardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		03065391CA189E84503E1B15 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Unicorn/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		91F17F932A45FBFC272530AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Unicorn/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iamphanisairam.Unicorn;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		923E2D96FE7820D87185ABC4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = Unicorn/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iamphanisairam.Unicorn;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		EEEA4F4F431D778AB095C9F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Unicorn/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5E13191E79B2B4CEA424A8B5 /* Build configuration list for PBXNativeTarget "Unicorn" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEEA4F4F431D778AB095C9F9 /* Debug */,
+				03065391CA189E84503E1B15 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FAF04864596DCF2F5E6BC77A /* Build configuration list for PBXProject "Unicorn" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91F17F932A45FBFC272530AC /* Debug */,
+				923E2D96FE7820D87185ABC4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DCE32208270527A675E29F9E /* Project object */;
+}
