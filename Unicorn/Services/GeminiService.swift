@@ -3,9 +3,9 @@ import Foundation
 final class GeminiService {
     static let shared = GeminiService()
 
-    /// Proxy URL: POST /gemini/{model}  — key stays on Cloudflare, never in binary
+    /// Proxy URL: POST /api/gemini?model={model}  — key stays on Vercel, never in binary
     private var proxyURL: String {
-        "\(Constants.proxyBaseURL)/gemini/\(Constants.geminiModel)"
+        "\(Constants.proxyBaseURL)/api/gemini?model=\(Constants.geminiModel)"
     }
 
     // MARK: - Request / Response Types

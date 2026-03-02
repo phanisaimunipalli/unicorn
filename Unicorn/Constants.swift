@@ -3,7 +3,7 @@ import Foundation
 enum Constants {
     // MARK: - Proxy (Gemini key lives on Cloudflare Worker, never in this binary)
     /// Replace with your deployed worker URL after running: cd proxy && npm run deploy
-    static let proxyBaseURL = "https://unicorn-proxy.YOUR_SUBDOMAIN.workers.dev"
+    static let proxyBaseURL = "https://proxy-ashen-zeta.vercel.app"
     static let geminiModel  = "gemini-3-flash-preview"
 
     /// Shared secret between app and proxy. Must match APP_TOKEN secret on the worker.
